@@ -1,0 +1,134 @@
+[
+  {
+    "id": "grocery",
+    "label": "Grocery",
+    "description": "Supermarkets and larger grocery options.",
+    "radiusMeters": 1200,
+    "osmFilters": [
+      {
+        "key": "shop",
+        "value": "supermarket"
+      },
+      {
+        "key": "shop",
+        "value": "grocery"
+      }
+    ]
+  },
+  {
+    "id": "pharmacy",
+    "label": "Pharmacy",
+    "description": "Pharmacies for prescriptions and health basics.",
+    "radiusMeters": 1200,
+    "osmFilters": [
+      {
+        "key": "amenity",
+        "value": "pharmacy"
+      }
+    ]
+  },
+  {
+    "id": "healthcare",
+    "label": "Clinics & Healthcare",
+    "description": "Clinics, doctors, and hospitals (applicant-relevant healthcare access).",
+    "radiusMeters": 2000,
+    "osmFilters": [
+      {
+        "key": "amenity",
+        "value": "clinic"
+      },
+      {
+        "key": "amenity",
+        "value": "doctors"
+      },
+      {
+        "key": "amenity",
+        "value": "hospital"
+      },
+      {
+        "key": "healthcare",
+        "value": "clinic"
+      },
+      {
+        "key": "healthcare",
+        "value": "doctor"
+      }
+    ]
+  },
+  {
+    "id": "schools",
+    "label": "Schools & Childcare",
+    "description": "Schools and kindergartens/daycare.",
+    "radiusMeters": 2000,
+    "osmFilters": [
+      {
+        "key": "amenity",
+        "value": "school"
+      },
+      {
+        "key": "amenity",
+        "value": "kindergarten"
+      }
+    ]
+  },
+  {
+    "id": "transit",
+    "label": "Transit",
+    "description": "Bus stops and rail stations.",
+    "radiusMeters": 900,
+    "osmFilters": [
+      {
+        "key": "highway",
+        "value": "bus_stop"
+      },
+      {
+        "key": "railway",
+        "value": "station"
+      },
+      {
+        "key": "public_transport",
+        "value": "station"
+      },
+      {
+        "key": "public_transport",
+        "value": "platform"
+      }
+    ]
+  },
+  {
+    "id": "parks",
+    "label": "Parks",
+    "description": "Parks and green space.",
+    "radiusMeters": 2000,
+    "osmFilters": [
+      {
+        "key": "leisure",
+        "value": "park"
+      }
+    ]
+  },
+  {
+    "id": "laundry",
+    "label": "Laundromats",
+    "description": "Laundry access (common need in affordable housing contexts).",
+    "radiusMeters": 1500,
+    "osmFilters": [
+      {
+        "key": "shop",
+        "value": "laundry"
+      }
+    ]
+  },
+  {
+    "id": "libraries",
+    "label": "Libraries",
+    "description": "Public libraries (internet access, resources).",
+    "radiusMeters": 2500,
+    "osmFilters": [
+      {
+        "key": "amenity",
+        "value": "library"
+      }
+    ]
+  }
+]

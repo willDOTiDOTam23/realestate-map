@@ -1,0 +1,87 @@
+[
+  {
+    "id": "los-altos-de-alameda",
+    "name": "Los Altos de Alameda",
+    "address": "5100 W Alameda Ave, Denver, CO 80219",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80219",
+    "yearBuilt": 2010,
+    "buildings": {
+      "count": 1,
+      "stories": 4
+    },
+    "units": 50,
+    "rentableSf": 43426,
+    "lotAreaAcres": 1.09,
+    "source": "Property Description slide (PDF screenshot provided by user)"
+  },
+  {
+    "id": "paloma-villages-i",
+    "name": "Paloma Villages I",
+    "address": "4200 Morrison Rd, Denver, CO 80219",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80219",
+    "yearBuilt": 2003,
+    "buildings": {
+      "count": 1,
+      "stories": 3
+    },
+    "units": 44,
+    "rentableSf": 44338,
+    "lotAreaAcres": 1.6,
+    "source": "Property Description slide (PDF screenshot provided by user)"
+  },
+  {
+    "id": "paloma-villages-ii",
+    "name": "Paloma Villages II",
+    "address": "3901 Morrison Rd, Denver, CO 80219",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80219",
+    "yearBuilt": 2003,
+    "buildings": {
+      "count": 1,
+      "stories": 3
+    },
+    "units": 36,
+    "rentableSf": 31202,
+    "lotAreaAcres": 0.96,
+    "source": "Property Description slide (PDF screenshot provided by user)"
+  },
+  {
+    "id": "paloma-villages-iii",
+    "name": "Paloma Villages III",
+    "address": "4205 Morrison Rd, Denver, CO 80219",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80219",
+    "yearBuilt": 2007,
+    "buildings": {
+      "count": 1,
+      "stories": 4
+    },
+    "units": 50,
+    "rentableSf": 46681,
+    "lotAreaAcres": 1.07,
+    "source": "Property Description slide (PDF screenshot provided by user)"
+  },
+  {
+    "id": "village-at-sloans-lake",
+    "name": "Village at Sloans Lake",
+    "address": "1551 Wolff St, Denver, CO 80204",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80204",
+    "yearBuilt": 2007,
+    "buildings": {
+      "count": 1,
+      "stories": 4
+    },
+    "units": 63,
+    "rentableSf": 52934,
+    "lotAreaAcres": 0.81,
+    "source": "Property Description slide (PDF screenshot provided by user)"
+  }
+]

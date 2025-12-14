@@ -1,0 +1,23 @@
+{
+  "appName": "Affordable Housing Amenity Map (Denver)",
+  "defaultCenter": {
+    "lng": -104.9903,
+    "lat": 39.7392
+  },
+  "defaultZoom": 11,
+  "nominatim": {
+    "endpoint": "https://nominatim.openstreetmap.org/search",
+    "format": "json",
+    "limit": 1,
+    "throttleMs": 1100,
+    "userAgentHint": "Set a descriptive User-Agent header (e.g., 'affordable-housing-map-demo/1.0 (contact: you@example.com)')"
+  },
+  "overpass": {
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "cacheTtlDays": 7
+  },
+  "attribution": {
+    "osm": "\u00a9 OpenStreetMap contributors",
+    "note": "Amenity data from OpenStreetMap (Overpass). Geocoding via Nominatim."
+  }
+}
